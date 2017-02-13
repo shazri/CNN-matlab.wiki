@@ -7,5 +7,8 @@ A wavelet transform was used as the convolutional layer. _" Section 4 shows that
 
 [1] Stephane Mallat, _"Understanding Deep Convolutional Networks"_ , Ecole Normale Superieure, CNRS, PSL 45 rue d’Ulm, 75005 Paris, France, Philosophical Transactions 2016.
 
+shazri
+mdshazrishahrir@gmail.com
+13 February 2017
 
 
